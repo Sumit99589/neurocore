@@ -1,0 +1,64 @@
+{
+  "config": {
+    "approximate": false,
+    "backend": "reference",
+    "license": "unspecified",
+    "limit": 20,
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "source": "tinystories",
+    "split_seed": 42,
+    "tokenizer_docs": 18
+  },
+  "dtype": "<u2",
+  "duplicates": {
+    "overlap_with_official_validation": 0,
+    "within_official_validation": 0,
+    "within_source": 0
+  },
+  "license": "cdla-sharing-1.0",
+  "official_validation": true,
+  "requested_vocab_size": 300,
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "schema": 1,
+  "seed": 42,
+  "source": "roneneldan/TinyStories",
+  "splits": {
+    "test": {
+      "bytes": 1571,
+      "bytes_per_text_token": 1.4751173708920189,
+      "documents": 2,
+      "documents_sha256": "ef60dc985140def785056956a3795435634a312be7701eea870238d8d35a9eea",
+      "max_tokens": 593,
+      "mean_tokens": 534.5,
+      "min_tokens": 476,
+      "sha256": "3c71358140b227f794b064c860f830596444dd54f46cff38f9dbe56933d3145c",
+      "tokens": 1069
+    },
+    "train": {
+      "bytes": 12087,
+      "bytes_per_text_token": 1.5309689677010767,
+      "documents": 18,
+      "documents_sha256": "2b6a044ceb0b8c9363c3a48f3eaae38d8f64f3f1c519c9a720e3e6491980d312",
+      "max_tokens": 598,
+      "mean_tokens": 440.6111111111111,
+      "min_tokens": 245,
+      "sha256": "c391a7f7534f4731dccf88e0b63e135335183a71e201ebabc7437624c0e50388",
+      "tokens": 7931
+    },
+    "validation": {
+      "bytes": 1550,
+      "bytes_per_text_token": 1.4918190567853706,
+      "documents": 2,
+      "documents_sha256": "e6c1f75ef6a3931555364518811befdfa47fdd29742b6c92517bd491a5740840",
+      "max_tokens": 809,
+      "mean_tokens": 521.5,
+      "min_tokens": 234,
+      "sha256": "c8f8fe491d04a65a81902e22833944a39cba2f0d8e8de4076b1ee5426e340e6d",
+      "tokens": 1043
+    }
+  },
+  "tokenizer_documents": 18,
+  "tokenizer_documents_sha256": "2b6a044ceb0b8c9363c3a48f3eaae38d8f64f3f1c519c9a720e3e6491980d312",
+  "version": "69c35011e70c1e99f868c157ed09f2bec5814d45e7e04986ae7a16883e4e79b2",
+  "vocab_size": 300
+}

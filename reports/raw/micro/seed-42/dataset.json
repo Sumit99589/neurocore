@@ -1,0 +1,69 @@
+{
+  "config": {
+    "approximate": false,
+    "backend": "hf",
+    "exclude_prefix": 20,
+    "license": "unspecified",
+    "limit": 5020,
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "source": "tinystories",
+    "split_seed": 42,
+    "tokenizer_docs": 4000
+  },
+  "dtype": "<u2",
+  "duplicates": {
+    "overlap_with_official_validation": 0,
+    "within_official_validation": 0,
+    "within_source": 0
+  },
+  "excluded_recurrences": 0,
+  "excluded_source_prefix": 20,
+  "excluded_texts_sha256": "cc77d81666aae65a959ed8abc1713d724d2dda13fd405faab88768e6b5a52e39",
+  "excluded_validation_prefix": 2,
+  "license": "cdla-sharing-1.0",
+  "official_validation": true,
+  "requested_vocab_size": 2048,
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "schema": 1,
+  "seed": 42,
+  "source": "roneneldan/TinyStories",
+  "splits": {
+    "test": {
+      "bytes": 417949,
+      "bytes_per_text_token": 3.613443997752129,
+      "documents": 500,
+      "documents_sha256": "2b7d75f00a4471b5d5e9e4dd50e02488a4521a940c4be04fd02be1a4ffaa2c6e",
+      "max_tokens": 909,
+      "mean_tokens": 233.33,
+      "min_tokens": 75,
+      "sha256": "63f4deb2490440c464501d7b54df592a8c3a5d3698c968940d02b851fec69bb1",
+      "tokens": 116665
+    },
+    "train": {
+      "bytes": 3772950,
+      "bytes_per_text_token": 3.6232343340814217,
+      "documents": 4500,
+      "documents_sha256": "6b90bf3001185c69d1eae286d5d0dc932405be164ac826cb80896c7eb2c5238d",
+      "max_tokens": 1378,
+      "mean_tokens": 233.40466666666666,
+      "min_tokens": 67,
+      "sha256": "772edac6ec1160d2f56df4f448412c33292a5212d652fab241b18d1b69c1a4b3",
+      "tokens": 1050321
+    },
+    "validation": {
+      "bytes": 405444,
+      "bytes_per_text_token": 3.6483429466125563,
+      "documents": 500,
+      "documents_sha256": "926e83900de6aed159b990f5ca6274a2406bc452e76fb599013a8f63c23d60c1",
+      "max_tokens": 1159,
+      "mean_tokens": 224.262,
+      "min_tokens": 57,
+      "sha256": "271171b5578b90ce6ad5ae9eb2a42a6ee3750ac2ad708b4fdeb05428bdc99f37",
+      "tokens": 112131
+    }
+  },
+  "tokenizer_documents": 4000,
+  "tokenizer_documents_sha256": "82baef091685b2777999309baffedeca188c29f575186f9b6e9905b30d479810",
+  "version": "7e83927ab4f59b15ef79188d28040cc3695e99f1bd681591a97e37ba6cd5faee",
+  "vocab_size": 2048
+}

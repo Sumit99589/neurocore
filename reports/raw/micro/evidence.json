@@ -1,0 +1,19 @@
+{
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "sources": "roneneldan/TinyStories",
+  "python": "3.12.14",
+  "datasets": "4.8.5",
+  "pyarrow": "27.0.0",
+  "source_sha256": "e1c0b5b132ff631b26cc56a278e3eaaa4ecebbac45c95b2dff05c0eb3754a608",
+  "restream_sha256": "e1c0b5b132ff631b26cc56a278e3eaaa4ecebbac45c95b2dff05c0eb3754a608",
+  "original_prefix_sha256": "f00d7b2cffaa95abba0fe8dc17f498aadb814412998ab2c9e81e0d53a23f804f",
+  "restream_prefix_sha256": "f00d7b2cffaa95abba0fe8dc17f498aadb814412998ab2c9e81e0d53a23f804f",
+  "identical": true,
+  "prefix_identical": true,
+  "split_rows": {
+    "train": 5020,
+    "validation": 502
+  },
+  "source_bytes": 4699546,
+  "parquet_range_bytes": 18928645
+}

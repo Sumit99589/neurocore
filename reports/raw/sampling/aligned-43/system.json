@@ -1,0 +1,14 @@
+{
+  "hardware": {
+    "device": "cpu",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "threads": 1,
+    "ram_gb": 17.59,
+    "torch": "2.8.0+cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "gpu": null
+  },
+  "git": "b7a2cc8ee053e799aa7ded8e809bd83774e76d26",
+  "world_size": 1
+}

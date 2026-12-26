@@ -1,0 +1,9 @@
+# Prespecified before fitting. Use the same model, split, tokenizer and update budget.
+base: configs/micro.yaml
+seeds: [42, 43, 44]
+overrides:
+  - data.limit=5020
+  - data.exclude_prefix=20
+  - data.split_seed=42
+  - train.device=cpu
+  - train.threads=1

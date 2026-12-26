@@ -1,0 +1,21 @@
+# The archived one-pass model is the paired reference at each seed.
+reference: experiments/full.yaml
+seeds: [42, 43, 44]
+arms:
+  full: single_pass
+  aligned: aligned_draws
+  random: offset_draws
+# Primary contrast isolates replacement on the same grid. Random offsets mimic
+# NeuroCore's original sampler and also change context boundaries.
+primary: aligned
+endpoint: 4103
+training_targets: 1050320
+fresh_source_offset: 5520
+fresh_documents: 500
+bootstrap: {seed: 2027, replicates: 10000, stories_per_block: 10}
+generation:
+  prompts: experiments/blind_prompts.json
+  sampling: {max_new_tokens: 64, temperature: 0.8, top_p: 0.95, top_k: 0, repetition_penalty: 1.0, use_cache: true}
+  seed_base: 8100
+  reviewers: 3
+  rubric: docs/blind-rubric.md

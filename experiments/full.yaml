@@ -1,0 +1,25 @@
+# Confirmatory endpoint is the final update. No early selection or test tuning.
+base: configs/micro.yaml
+seeds: [42, 43, 44]
+overrides:
+  - data.limit=5020
+  - data.exclude_prefix=20
+  - data.split_seed=42
+  - train.device=cpu
+  - train.threads=1
+  - train.steps=4103
+  - train.sampling=single_pass
+  - train.validate_every=200
+  - train.sample_every=500
+  - train.save_every=500
+# New evaluation rows come after all previous rows, filtered for exact overlap.
+fresh_source_offset: 5020
+fresh_documents: 500
+primary_baseline: {name: bigram, alpha: 0.1}
+# Secondary: the three previous frozen 500-update Micro checkpoints on this same holdout,
+# validation-selected additive and interpolated discount bigrams, and an equal-weight
+# mixture of the three full-pass decoders. No test-based selection.
+bootstrap: {seed: 2026, replicates: 10000, stories_per_block: 10}
+# Two exploratory diagnostics, neither used to select settings
+validation_contexts: [1, 8, 32, 128]
+group_test_by_training_pair_presence: true

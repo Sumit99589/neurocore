@@ -1,0 +1,935 @@
+[
+  {
+    "case": "reference",
+    "seed": 42,
+    "run": "abl-reference-42",
+    "status": "completed",
+    "loss": 0.6564572228471343,
+    "perplexity": 1.9279499240484512,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.26119504739514027,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 14963.017446625376,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "rope",
+    "seed": 42,
+    "run": "abl-rope-42",
+    "status": "completed",
+    "loss": 0.4960154065230752,
+    "perplexity": 1.6421648576745864,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.19735751714881136,
+    "parameters": 107136,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 13136.002027468068,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "rms",
+    "seed": 42,
+    "run": "abl-rms-42",
+    "status": "completed",
+    "loss": 0.6826740397247241,
+    "perplexity": 1.9791630230876673,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.2716263481540724,
+    "parameters": 110912,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 16855.184879688008,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "swiglu",
+    "seed": 42,
+    "run": "abl-swiglu-42",
+    "status": "completed",
+    "loss": 0.9657037041106202,
+    "perplexity": 2.6266353803871487,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.38423984988824333,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 10600.561866528175,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "gqa",
+    "seed": 42,
+    "run": "abl-gqa-42",
+    "status": "completed",
+    "loss": 0.6705452156656594,
+    "perplexity": 1.9553030919487733,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.26680046054906625,
+    "parameters": 103040,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 13056.718697776021,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "sdpa",
+    "seed": 42,
+    "run": "abl-sdpa-42",
+    "status": "completed",
+    "loss": 0.6564572071218278,
+    "perplexity": 1.9279498937308481,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.26119504113826314,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 14490.4563579667,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "depth",
+    "seed": 42,
+    "run": "abl-depth-42",
+    "status": "completed",
+    "loss": 0.7245976019872091,
+    "perplexity": 2.063900423417418,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.2883071408257265,
+    "parameters": 152448,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 11914.35549850032,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "context",
+    "seed": 42,
+    "run": "abl-context-42",
+    "status": "completed",
+    "loss": 0.5910794865180028,
+    "perplexity": 1.8059368480350861,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.23518217047832865,
+    "parameters": 109184,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 17975.432536617227,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "vocab",
+    "seed": 42,
+    "run": "abl-vocab-42",
+    "status": "completed",
+    "loss": 1.058738392344483,
+    "perplexity": 2.882731817617335,
+    "tokens": 5116,
+    "bytes": 10555,
+    "bits_per_byte": 0.7403473036519049,
+    "parameters": 107136,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 16516.636452632447,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "fp16",
+    "seed": 42,
+    "run": "abl-fp16-42",
+    "status": "pending",
+    "reason": "mixed precision training is enabled only on CUDA"
+  },
+  {
+    "case": "bf16",
+    "seed": 42,
+    "run": "abl-bf16-42",
+    "status": "pending",
+    "reason": "mixed precision training is enabled only on CUDA"
+  },
+  {
+    "case": "reference",
+    "seed": 43,
+    "run": "abl-reference-43",
+    "status": "completed",
+    "loss": 0.6652383231002823,
+    "perplexity": 1.9449539935722218,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.26468892303086705,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 18280.485242684626,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "rope",
+    "seed": 43,
+    "run": "abl-rope-43",
+    "status": "completed",
+    "loss": 0.46088528674068996,
+    "perplexity": 1.585476965618111,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.18337973918826056,
+    "parameters": 107136,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 14247.726528350897,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "rms",
+    "seed": 43,
+    "run": "abl-rms-43",
+    "status": "completed",
+    "loss": 0.6993636953916716,
+    "perplexity": 2.0124717549239035,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.27826692617076376,
+    "parameters": 110912,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 19609.9384274817,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "e774b05ae5f26e24b4a635cf9c8bd027f3726f31",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "swiglu",
+    "seed": 43,
+    "run": "abl-swiglu-43",
+    "status": "completed",
+    "loss": 0.9512097729886368,
+    "perplexity": 2.5888396739399724,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.3784729196228878,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 16775.71933398858,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "gqa",
+    "seed": 43,
+    "run": "abl-gqa-43",
+    "status": "completed",
+    "loss": 0.697228686255059,
+    "perplexity": 2.008179692766289,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.2774174362219625,
+    "parameters": 103040,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 16264.24121987031,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "sdpa",
+    "seed": 43,
+    "run": "abl-sdpa-43",
+    "status": "completed",
+    "loss": 0.6652383231002823,
+    "perplexity": 1.9449539935722218,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.26468892303086705,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 16227.365619487682,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "depth",
+    "seed": 43,
+    "run": "abl-depth-43",
+    "status": "completed",
+    "loss": 0.6743937066149277,
+    "perplexity": 1.96284255667659,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.2683317206843942,
+    "parameters": 152448,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 10066.648391225937,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "context",
+    "seed": 43,
+    "run": "abl-context-43",
+    "status": "completed",
+    "loss": 0.586535035437712,
+    "perplexity": 1.797748476294704,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.23337399764696984,
+    "parameters": 109184,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 14571.276482509402,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "vocab",
+    "seed": 43,
+    "run": "abl-vocab-43",
+    "status": "completed",
+    "loss": 1.0574115815807639,
+    "perplexity": 2.8789095143101298,
+    "tokens": 5116,
+    "bytes": 10555,
+    "bits_per_byte": 0.7394195005435275,
+    "parameters": 107136,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 14895.031471294737,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "fp16",
+    "seed": 43,
+    "run": "abl-fp16-43",
+    "status": "pending",
+    "reason": "mixed precision training is enabled only on CUDA"
+  },
+  {
+    "case": "bf16",
+    "seed": 43,
+    "run": "abl-bf16-43",
+    "status": "pending",
+    "reason": "mixed precision training is enabled only on CUDA"
+  },
+  {
+    "case": "reference",
+    "seed": 44,
+    "run": "abl-reference-44",
+    "status": "completed",
+    "loss": 0.6506638784090787,
+    "perplexity": 1.9168129374279204,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.25888995755469124,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 11279.919307819373,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "rope",
+    "seed": 44,
+    "run": "abl-rope-44",
+    "status": "completed",
+    "loss": 0.46989450877329525,
+    "perplexity": 1.5998254167695711,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.1869643812546449,
+    "parameters": 107136,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 9074.705259655253,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "rms",
+    "seed": 44,
+    "run": "abl-rms-44",
+    "status": "completed",
+    "loss": 0.6851762504931456,
+    "perplexity": 1.9841215071154505,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.27262194244034726,
+    "parameters": 110912,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 13093.783116786757,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "swiglu",
+    "seed": 44,
+    "run": "abl-swiglu-44",
+    "status": "completed",
+    "loss": 1.1450130524237268,
+    "perplexity": 3.142482373582976,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.4555845043470758,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 14412.328689353564,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "gqa",
+    "seed": 44,
+    "run": "abl-gqa-44",
+    "status": "completed",
+    "loss": 0.6626015089500896,
+    "perplexity": 1.939832266848769,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.2636397719621277,
+    "parameters": 103040,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 12182.99064919702,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "sdpa",
+    "seed": 44,
+    "run": "abl-sdpa-44",
+    "status": "completed",
+    "loss": 0.6506638731673099,
+    "perplexity": 1.91681292738043,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.25888995546906557,
+    "parameters": 111232,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 11872.976952597084,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "depth",
+    "seed": 44,
+    "run": "abl-depth-44",
+    "status": "completed",
+    "loss": 0.667888723915281,
+    "perplexity": 1.9501157385468548,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.2657434800414324,
+    "parameters": 152448,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 9640.062497833089,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "context",
+    "seed": 44,
+    "run": "abl-context-44",
+    "status": "completed",
+    "loss": 0.5936563820087062,
+    "perplexity": 1.810596559771839,
+    "tokens": 2911,
+    "bytes": 10555,
+    "bits_per_byte": 0.23620748075964051,
+    "parameters": 109184,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 21619.98716929918,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "vocab",
+    "seed": 44,
+    "run": "abl-vocab-44",
+    "status": "completed",
+    "loss": 1.0466993151464157,
+    "perplexity": 2.848234461557855,
+    "tokens": 5116,
+    "bytes": 10555,
+    "bits_per_byte": 0.7319287005234125,
+    "parameters": 107136,
+    "train_tokens": 40960,
+    "train_tokens_per_sec": 18578.65051185985,
+    "documents": {
+      "test": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "train": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "validation": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19"
+    },
+    "system": {
+      "hardware": {
+        "device": "cpu",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 1,
+        "ram_gb": 17.59,
+        "torch": "2.8.0+cpu",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.14",
+        "gpu": null
+      },
+      "git": "7cb148d0e6b84382f87376b653ad7dcc3b512356",
+      "world_size": 1
+    }
+  },
+  {
+    "case": "fp16",
+    "seed": 44,
+    "run": "abl-fp16-44",
+    "status": "pending",
+    "reason": "mixed precision training is enabled only on CUDA"
+  },
+  {
+    "case": "bf16",
+    "seed": 44,
+    "run": "abl-bf16-44",
+    "status": "pending",
+    "reason": "mixed precision training is enabled only on CUDA"
+  }
+]

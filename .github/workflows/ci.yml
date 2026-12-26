@@ -1,0 +1,42 @@
+name: NeuroCore CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.9"
+          enable-cache: true
+      - run: uv sync --locked --python ${{ matrix.python }} --extra hf
+      - run: .venv/bin/ruff check && .venv/bin/ruff format --check
+      - run: .venv/bin/pytest -q
+        env:
+          HF_HUB_OFFLINE: '1'
+          HF_DATASETS_OFFLINE: '1'
+      - run: .venv/bin/neurocore train --config configs/smoke.yaml
+      - run: .venv/bin/neurocore evaluate --checkpoint runs/smoke/best
+      - run: .venv/bin/neurocore benchmark --repeats 3
+  studio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.9"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: studio/package-lock.json
+      - run: uv sync --locked --python 3.12
+      - run: npm ci && npm run build && npx playwright install --with-deps chromium && npm test
+        working-directory: studio

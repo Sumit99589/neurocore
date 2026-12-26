@@ -1,0 +1,126 @@
+{
+  "all_packed_stream_checksums": true,
+  "all_selected_weight_checksums": true,
+  "all_sampler_fingerprints": true,
+  "full_bigram_fit_transitions": 1050320,
+  "validation": {
+    "full_bigram": {
+      "observed_pairs": 96891,
+      "tokens": 112130,
+      "bytes": 405444,
+      "loss": 3.7037029317256405,
+      "perplexity": 40.59735560991086,
+      "bits_per_byte": 1.4777522476193903
+    },
+    "by_seed": {
+      "42": {
+        "matched_bigram": {
+          "observed_pairs": 31122,
+          "tokens": 112130,
+          "bytes": 405444,
+          "loss": 4.396183766498712,
+          "perplexity": 81.140625487985,
+          "bits_per_byte": 1.7540473849139122
+        },
+        "micro": {
+          "loss": 4.2809785635159,
+          "perplexity": 72.31116646581114,
+          "bits_per_byte": 1.7080812934687812
+        }
+      },
+      "43": {
+        "matched_bigram": {
+          "observed_pairs": 30890,
+          "tokens": 112130,
+          "bytes": 405444,
+          "loss": 4.38875903254535,
+          "perplexity": 80.54040891244729,
+          "bits_per_byte": 1.7510849666288029
+        },
+        "micro": {
+          "loss": 4.254491288377249,
+          "perplexity": 70.42098410175335,
+          "bits_per_byte": 1.697513051066247
+        }
+      },
+      "44": {
+        "matched_bigram": {
+          "observed_pairs": 31117,
+          "tokens": 112130,
+          "bytes": 405444,
+          "loss": 4.387027459692406,
+          "perplexity": 80.40106800109518,
+          "bits_per_byte": 1.7503940808524525
+        },
+        "micro": {
+          "loss": 4.255895512750207,
+          "perplexity": 70.5199404261775,
+          "bits_per_byte": 1.698073327028319
+        }
+      }
+    },
+    "micro_mean": 4.2637884548811185,
+    "matched_bigram_mean": 4.390656752912156
+  },
+  "test": {
+    "full_bigram": {
+      "observed_pairs": 96891,
+      "tokens": 116664,
+      "bytes": 417949,
+      "loss": 3.7978918461858635,
+      "perplexity": 44.607046783965124,
+      "bits_per_byte": 1.5294338724867411
+    },
+    "by_seed": {
+      "42": {
+        "matched_bigram": {
+          "observed_pairs": 31122,
+          "tokens": 116664,
+          "bytes": 417949,
+          "loss": 4.498660889345423,
+          "perplexity": 89.89666907502891,
+          "bits_per_byte": 1.8116377779177812
+        },
+        "micro": {
+          "loss": 4.402177540843791,
+          "perplexity": 81.62842450563643,
+          "bits_per_byte": 1.7727833535935245
+        }
+      },
+      "43": {
+        "matched_bigram": {
+          "observed_pairs": 30890,
+          "tokens": 116664,
+          "bytes": 417949,
+          "loss": 4.491000623822279,
+          "perplexity": 89.21066755170212,
+          "bits_per_byte": 1.8085529429520077
+        },
+        "micro": {
+          "loss": 4.3771293978628,
+          "perplexity": 79.60917880816312,
+          "bits_per_byte": 1.7626963158711386
+        }
+      },
+      "44": {
+        "matched_bigram": {
+          "observed_pairs": 31117,
+          "tokens": 116664,
+          "bytes": 417949,
+          "loss": 4.490489634575459,
+          "perplexity": 89.16509350479718,
+          "bits_per_byte": 1.8083471645111744
+        },
+        "micro": {
+          "loss": 4.371269213518128,
+          "perplexity": 79.14401863819315,
+          "bits_per_byte": 1.760336384414755
+        }
+      }
+    },
+    "micro_mean": 4.383525384074907,
+    "matched_bigram_mean": 4.493383715914387
+  },
+  "maximum_absolute_error": 4.440892098500626e-16,
+  "comparisons": 136
+}

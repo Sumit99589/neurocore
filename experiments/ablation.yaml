@@ -1,0 +1,25 @@
+# Each row changes a single factor, except adjustments indicated below.
+base: configs/smoke.yaml
+seeds: [42, 43, 44]
+common:
+  - train.steps=80
+  - train.sample_every=0
+  - train.save_every=80
+  - train.keep=1
+  - train.threads=1
+  - train.device=cpu
+  - train.validation_tokens=1000000
+  - data.split_seed=42
+cases:
+  reference: []
+  rope: [model.position=rope]
+  rms: [model.norm=rms]
+  # Match the two GELU matrices with three smaller SwiGLU matrices.
+  swiglu: [model.activation=swiglu, model.hidden=128]
+  gqa: [model.kv_heads=2]
+  sdpa: [model.backend=sdpa]
+  depth: [model.layers=3]
+  context: [model.context=32, train.batch_size=16]
+  vocab: [model.vocab_size=320]
+  fp16: [train.precision=fp16]
+  bf16: [train.precision=bf16]

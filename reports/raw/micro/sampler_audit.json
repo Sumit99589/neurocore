@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 42,
+    "step": 500,
+    "checkpoint_sampler_state_match": true,
+    "sampled_pairs_sha256": "aa7e7189d2722936da85be2ea527462b3db45e140c4e0deab48a5502840f5c57",
+    "unique_transition_positions": 120021
+  },
+  {
+    "seed": 43,
+    "step": 500,
+    "checkpoint_sampler_state_match": true,
+    "sampled_pairs_sha256": "dad2a8a427f69635b092061f2a3eccebf010f368ec278be88fda8ff6c53d3d93",
+    "unique_transition_positions": 119319
+  },
+  {
+    "seed": 44,
+    "step": 500,
+    "checkpoint_sampler_state_match": true,
+    "sampled_pairs_sha256": "83ef2e7c9e9698e093de635c846756da25c10278c2e307763fa0ca2e3f43b5dd",
+    "unique_transition_positions": 120793
+  }
+]

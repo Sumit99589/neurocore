@@ -1,0 +1,18 @@
+# Longer memorization demo. Distinct from the 100-update smoke release and the study.
+seed: 42
+data: {source: fixture, limit: 500, split_seed: 42}
+model:
+  vocab_size: 448
+  position: rope
+  norm: rms
+  backend: sdpa
+  kv_heads: 2
+train:
+  run: fixture-demo
+  steps: 400
+  warmup: 20
+  validate_every: 50
+  save_every: 100
+  sample_every: 100
+  device: cpu
+  threads: 1

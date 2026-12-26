@@ -1,0 +1,119 @@
+[
+  {
+    "run": "full-42",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.219277932873621,
+      "perplexity": 25.010054721542037,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.2963691225012652
+    },
+    "absolute_error": 6.769178106935669e-09
+  },
+  {
+    "run": "aligned-42",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.2222699564649657,
+      "perplexity": 25.084997454593807,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.2975739787076854
+    },
+    "absolute_error": 8.161973319431581e-10
+  },
+  {
+    "run": "random-42",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.2324438689565596,
+      "perplexity": 25.341512692719714,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.301670905498147
+    },
+    "absolute_error": 1.0729490629302063e-08
+  },
+  {
+    "run": "full-43",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.200406958815439,
+      "perplexity": 24.542515958297045,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.288769981143901
+    },
+    "absolute_error": 4.116625706984678e-09
+  },
+  {
+    "run": "aligned-43",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.2184559074958488,
+      "perplexity": 24.98950426951521,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.296038101589161
+    },
+    "absolute_error": 2.609394478270133e-09
+  },
+  {
+    "run": "random-43",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.2075937741660816,
+      "perplexity": 24.719533824169027,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.2916640355573312
+    },
+    "absolute_error": 7.338131435830064e-09
+  },
+  {
+    "run": "full-44",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.1996087678326286,
+      "perplexity": 24.52293415941094,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.2884485580901759
+    },
+    "absolute_error": 7.432439552701453e-09
+  },
+  {
+    "run": "aligned-44",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.2091454865121904,
+      "perplexity": 24.75792120537826,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.292288893682179
+    },
+    "absolute_error": 6.82462086842861e-09
+  },
+  {
+    "run": "random-44",
+    "hashes_match": true,
+    "matched_generations": 12,
+    "test": {
+      "loss": 3.214723207013766,
+      "perplexity": 24.896399808517028,
+      "tokens": 126510,
+      "bytes": 453241,
+      "bits_per_byte": 1.2945349826446597
+    },
+    "absolute_error": 1.7285275877299e-08
+  }
+]

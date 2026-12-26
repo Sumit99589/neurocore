@@ -1,0 +1,976 @@
+{
+  "ratings": [
+    {
+      "id": "770880",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "The door becomes an old man, then clouds take over."
+    },
+    {
+      "id": "423330",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "The duck addresses Dad before a crying boy appears."
+    },
+    {
+      "id": "904948",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Sky walking and scattered boat talk ignore the heat."
+    },
+    {
+      "id": "380401",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "No clear forest resident emerges from the kitchen fragments."
+    },
+    {
+      "id": "602881",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Fused words and tree talk displace the broken toy."
+    },
+    {
+      "id": "978843",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Repeated praise precedes a garbled offer to take it."
+    },
+    {
+      "id": "952763",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Dad and a laughing voice replace the fox and duck."
+    },
+    {
+      "id": "402092",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Repeated praise and doubled Lily obscure whose turn it is."
+    },
+    {
+      "id": "730829",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Tim's garbled invitation derails the journey and apples disappear."
+    },
+    {
+      "id": "532545",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "They retrieve the toy but put it into \u201cthe chess.\u201d"
+    },
+    {
+      "id": "328302",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A forest replaces the car and Anna speaks in fragments."
+    },
+    {
+      "id": "728803",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "\u201cSumpy\u201d explains little before children seek a toy car."
+    },
+    {
+      "id": "737867",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Sam's excitement repeats before unrelated friends and a man appear."
+    },
+    {
+      "id": "692956",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Broken phrases introduce birds and a girl without a journey."
+    },
+    {
+      "id": "514786",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Ambiguous pronouns and a \u201cmadch\u201d leave the basket untraceable."
+    },
+    {
+      "id": "998519",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Excitement repeats around muddled toy talk, losing the apples."
+    },
+    {
+      "id": "265857",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "\u201cLily and Lily\u201d and kitchen talk displace Ben's cap."
+    },
+    {
+      "id": "589640",
+      "fit": 1,
+      "coherence": 1,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "The mouse considers jumping into water before garbled dialogue."
+    },
+    {
+      "id": "630875",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Mia offers brief encouragement, then speech dissolves without helping."
+    },
+    {
+      "id": "698630",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Repeated \u201ca big\u201d leads to park scenes without singing."
+    },
+    {
+      "id": "717970",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "The repeated big tree supplants the missing car."
+    },
+    {
+      "id": "137467",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Pride in birds and muddled rainbow action ignore heat."
+    },
+    {
+      "id": "527016",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "An unidentified hunter shifts from traps to a \u201cmep.\u201d"
+    },
+    {
+      "id": "491596",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Unclear sharing talk gives way to Ben and a corner."
+    },
+    {
+      "id": "294996",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Dad, fish and bird appear without addressing the toy."
+    },
+    {
+      "id": "935338",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "\u201cCan't find it\u201d faintly recalls the search amid unrelated speakers."
+    },
+    {
+      "id": "626856",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Garbled toy descriptions never explain sadness and address Mom."
+    },
+    {
+      "id": "776676",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Another Lily appears and repeated play replaces carrying apples."
+    },
+    {
+      "id": "399318",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "The mouse wants to jump, then John returns treeward."
+    },
+    {
+      "id": "986945",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Impatience has no clear object and flower talk confuses speakers."
+    },
+    {
+      "id": "464783",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "\u201cToo high\u201d hints at trouble before Tim and Lily intrude."
+    },
+    {
+      "id": "227659",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Running toward the TV shifts to Tom and garbled reading."
+    },
+    {
+      "id": "492102",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Repeated play phrases follow an incomprehensible rock episode."
+    },
+    {
+      "id": "780856",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A girl offers unclear help after a broken opening."
+    },
+    {
+      "id": "311888",
+      "fit": 0,
+      "coherence": 1,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "A forest walk recurs around garbled actions without the car."
+    },
+    {
+      "id": "755822",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Cloud exploration and an unintelligible invention abandon the river."
+    },
+    {
+      "id": "532990",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "The fish acquires a hand and explores a park."
+    },
+    {
+      "id": "758922",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Repeated \u201ca big\u201d introduces a mother without any melting."
+    },
+    {
+      "id": "241876",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Garbled advice about water and farmers gives no kitten help."
+    },
+    {
+      "id": "742720",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Couch fragments and animal hugs offer no toy repair."
+    },
+    {
+      "id": "762492",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Ben calls Lily about finding it, then addresses Tom."
+    },
+    {
+      "id": "721725",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Running back to friends and a dog displace the boat."
+    },
+    {
+      "id": "400234",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Sam tries something, but the tiny door becomes big."
+    },
+    {
+      "id": "579680",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Happiness repeats around a premature ending and unrelated rabbit."
+    },
+    {
+      "id": "347638",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "A vague garden resident wants to play, then fears something."
+    },
+    {
+      "id": "890268",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Dog reassurance ignores Jo's request and speakers change abruptly."
+    },
+    {
+      "id": "462284",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A strange forest and bedroom window leave the car forgotten."
+    },
+    {
+      "id": "516397",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Muddled post and song references offer no response to damage."
+    },
+    {
+      "id": "544602",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Repeated size descriptions and sky jumping displace underwater singing."
+    },
+    {
+      "id": "654544",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Repeated big tree wording keeps the garden but loses the door."
+    },
+    {
+      "id": "100297",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "Doubled phrases frame disconnected toy car and beach events."
+    },
+    {
+      "id": "974813",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "The ice cream becomes a mother after repeated size words."
+    },
+    {
+      "id": "288364",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Songs, a happy house and an elephant ignore sunlight."
+    },
+    {
+      "id": "971857",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "The duck claims to be a flower without explaining sadness."
+    },
+    {
+      "id": "619420",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A vague failed search follows a disconnected race and stranger."
+    },
+    {
+      "id": "569267",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "The girl's vague search follows cats and doubled excitement."
+    },
+    {
+      "id": "945531",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Max and invented objects replace Mia and the kitten."
+    },
+    {
+      "id": "735423",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "An incomprehensible box description leads to unrelated cat activities."
+    },
+    {
+      "id": "307938",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A new toy surfaces, but Mom apparently becomes it."
+    },
+    {
+      "id": "701498",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "Two smiling speech introductions follow an irrelevant dog remark."
+    },
+    {
+      "id": "873354",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Trash becomes a boy amid garbled references to parents."
+    },
+    {
+      "id": "884571",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Pronouns shift before a park and cat replace singing."
+    },
+    {
+      "id": "114326",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "\u201cVery first\u201d identifies nobody before unrelated garden play."
+    },
+    {
+      "id": "619097",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Unclear talk of \u201cbran\u201d and laughter never addresses the cap."
+    },
+    {
+      "id": "732988",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Repeated happiness and garbled hiding talk obscure the kitten."
+    },
+    {
+      "id": "246924",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Sam declines exploration before an unexplained tree and box."
+    },
+    {
+      "id": "498945",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A mouse and mother appear but actions remain unclear."
+    },
+    {
+      "id": "434965",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Unexplained excitement recurs as strangers replace both animals."
+    },
+    {
+      "id": "266617",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A confusing park game and toy lesson ignore the cap."
+    },
+    {
+      "id": "203114",
+      "fit": 1,
+      "coherence": 1,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Lily mentions walking but Mom switches to confusing truck talk."
+    },
+    {
+      "id": "616853",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Wearing cats and a farmer's hug offer no clear rescue."
+    },
+    {
+      "id": "676971",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Ben requests a book before Lily and a bird interrupt."
+    },
+    {
+      "id": "937573",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Sam's excitement repeats before he inexplicably becomes his mother."
+    },
+    {
+      "id": "981372",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "The ice cream walks skyward and follows a box."
+    },
+    {
+      "id": "553949",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Confused apologies to Lily and Tom ignore the cap."
+    },
+    {
+      "id": "625101",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "Stuttering size descriptions and a boy replace the kitten."
+    },
+    {
+      "id": "821594",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "A garbled door description leads to unrelated animals and objects."
+    },
+    {
+      "id": "552958",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Tentative permission addresses Mom before the bird takes over."
+    },
+    {
+      "id": "918174",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A broken remark about weight precedes bird and girl fragments."
+    },
+    {
+      "id": "460841",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A house and boy emerge but his new family appears abruptly."
+    },
+    {
+      "id": "119045",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Tim picks something up but offers nobody the new toy."
+    },
+    {
+      "id": "509761",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Broken phrases continue past \u201cThe end\u201d without heat effects."
+    },
+    {
+      "id": "491383",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Shifting pronouns and a crow displace the singing goal."
+    },
+    {
+      "id": "853719",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 2,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Readable backyard action turns the fish into a boy."
+    },
+    {
+      "id": "878223",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "An unclear wish gives way to a frightened girl's speech."
+    },
+    {
+      "id": "973710",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "An apple and a bear distract from the car entirely."
+    },
+    {
+      "id": "349116",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A girl appears near the grass amid invented words."
+    },
+    {
+      "id": "139898",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Ben's garbled offer leads to unrelated bird talk."
+    },
+    {
+      "id": "219072",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A garbled toy mention leads to song and park fragments."
+    },
+    {
+      "id": "272919",
+      "fit": 0,
+      "coherence": 1,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Lily travels with friends to a rabbit, losing the apples."
+    },
+    {
+      "id": "236966",
+      "fit": 1,
+      "coherence": 1,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Ben looks up repeatedly before garbled speech obscures his plan."
+    },
+    {
+      "id": "637778",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "Repeated size fragments introduce a three-year-old man without melting."
+    },
+    {
+      "id": "747764",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "Repeated \u201ca big\u201d and confused weather displace the basket."
+    },
+    {
+      "id": "432722",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A blue car, room and changing speakers replace the door."
+    },
+    {
+      "id": "376264",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Doubled praise and garbled wording leave the turn unresolved."
+    },
+    {
+      "id": "948806",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Children and locks appear before a premature ending."
+    },
+    {
+      "id": "680004",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A frightened mouse emerges but invented words obscure events."
+    },
+    {
+      "id": "140063",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "A duck replaces the kitten amid repeated muddled offers."
+    },
+    {
+      "id": "667080",
+      "fit": 0,
+      "coherence": 1,
+      "readability": 1,
+      "nonrepetition": 1,
+      "cutoff": false,
+      "note": "Repeated big sights link park scenes that abandon singing."
+    },
+    {
+      "id": "539067",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A frightened mouse gives way abruptly to Tom's mother."
+    },
+    {
+      "id": "410009",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Broken family and walking phrases abandon underwater singing."
+    },
+    {
+      "id": "416960",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "The repeated little girl changes moods without explaining the duck."
+    },
+    {
+      "id": "895308",
+      "fit": 1,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 1,
+      "cutoff": true,
+      "note": "Sam's repeated excitement contradicts itself after a false ending."
+    },
+    {
+      "id": "569976",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Invented objects and a stray moral supplant the car."
+    },
+    {
+      "id": "983456",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 1,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Cat praise and a bird replace the swing exchange."
+    },
+    {
+      "id": "101586",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": false,
+      "note": "Timmy and a talking lion interrupt garbled hiding references."
+    },
+    {
+      "id": "905383",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "Lily seemingly answers herself about playing, forgetting the apples."
+    },
+    {
+      "id": "227296",
+      "fit": 0,
+      "coherence": 0,
+      "readability": 0,
+      "nonrepetition": 2,
+      "cutoff": true,
+      "note": "A girl offers help to a dress, losing the kitten."
+    }
+  ]
+}

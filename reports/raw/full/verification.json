@@ -1,0 +1,35 @@
+[
+  {
+    "seed": 42,
+    "opening_ids_equal": true,
+    "hashes_equal": true,
+    "loss": 3.396755922608596,
+    "perplexity": 29.867051689183562,
+    "tokens": 106693,
+    "bytes": 386537,
+    "bits_per_byte": 1.3526447007155775,
+    "abs_loss_difference": 6.248358719318503e-09
+  },
+  {
+    "seed": 43,
+    "opening_ids_equal": true,
+    "hashes_equal": true,
+    "loss": 3.36983110490551,
+    "perplexity": 29.073616251939203,
+    "tokens": 106693,
+    "bytes": 386537,
+    "bits_per_byte": 1.34192279051255,
+    "abs_loss_difference": 1.9259149830475053e-09
+  },
+  {
+    "seed": 44,
+    "opening_ids_equal": true,
+    "hashes_equal": true,
+    "loss": 3.376887129482341,
+    "perplexity": 29.279485859110725,
+    "tokens": 106693,
+    "bytes": 386537,
+    "bits_per_byte": 1.3447326168496272,
+    "abs_loss_difference": 4.744041603998994e-09
+  }
+]

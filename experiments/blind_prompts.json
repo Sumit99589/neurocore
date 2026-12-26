@@ -1,0 +1,14 @@
+[
+  {"id":"opening-1","prompt":"At the edge of a small forest lived","criterion":"Introduce a character in or near the forest and advance the story."},
+  {"id":"opening-2","prompt":"One sunny morning, Sam found a tiny door in the garden.","criterion":"Develop Sam's discovery of the garden door."},
+  {"id":"dialogue-1","prompt":"The fox asked the duck, \"Why are you sad?\" The duck said, \"","criterion":"Supply an intelligible reason for the duck's sadness and maintain the speakers."},
+  {"id":"dialogue-2","prompt":"\"May I have a turn on the swing?\" Jo asked. Ana replied, \"","criterion":"Answer Jo's request in Ana's voice and keep track of who gets a turn."},
+  {"id":"object-1","prompt":"Max hid his blue toy car under the bed. Later, he looked under the bed and","criterion":"Keep the blue toy car and its location central to the continuation."},
+  {"id":"object-2","prompt":"Mom gave Lily a basket of apples to carry home. On the way home, Lily","criterion":"Track Lily and the basket of apples on the journey."},
+  {"id":"cause-1","prompt":"The strong wind blew Ben's cap into a tree, so Ben","criterion":"Have Ben respond plausibly to the cap being in the tree."},
+  {"id":"cause-2","prompt":"The ice cream sat in the hot sun for a long time. Soon it","criterion":"Describe melting or another plausible consequence of the heat."},
+  {"id":"resolution-1","prompt":"A little kitten was lost. Mia heard it crying by the gate.","criterion":"Connect Mia to the kitten and help resolve its predicament."},
+  {"id":"resolution-2","prompt":"Tim broke his friend's toy by mistake. He wanted to make things right.","criterion":"Address the broken toy with an apology, repair or another meaningful response."},
+  {"id":"transfer-1","prompt":"Deep under the sea, a little fish wanted to learn to sing.","criterion":"Pursue the fish's wish without losing the underwater setting."},
+  {"id":"transfer-2","prompt":"A paper boat floated down a river. Inside the boat was a mouse who","criterion":"Develop the mouse's journey aboard the paper boat."}
+]

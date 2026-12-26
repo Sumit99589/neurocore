@@ -1,0 +1,15 @@
+seed: 42
+data:
+  source: tinystories
+  revision: f54c09fd23315a6f9c86f9dc80f725de7d8f9c64
+  limit: 20
+  split_seed: 42
+  tokenizer_docs: 18
+  backend: reference
+model:
+  vocab_size: 300
+train:
+  run: stories-probe
+  steps: 100
+  sample_every: 0
+  device: cpu

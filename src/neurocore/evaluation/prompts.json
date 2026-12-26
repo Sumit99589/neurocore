@@ -1,0 +1,32 @@
+[
+  {
+    "id": "opening",
+    "prompt": "Once upon a time",
+    "criterion": "Introduce a character and setting, then advance the story."
+  },
+  {
+    "id": "dialogue",
+    "prompt": "The rabbit looked at Mia and asked, \"",
+    "criterion": "Complete a plausible question and maintain the speakers' identities."
+  },
+  {
+    "id": "object",
+    "prompt": "Ben put the red ball in a box. When he opened the box,",
+    "criterion": "Preserve the identity and location of the ball."
+  },
+  {
+    "id": "cause",
+    "prompt": "It started to rain, so the children",
+    "criterion": "Describe an action that follows from the weather."
+  },
+  {
+    "id": "resolution",
+    "prompt": "Lily could not find her hat. Then she heard a sound behind the tree.",
+    "criterion": "Connect the sound to the search and offer a coherent resolution."
+  },
+  {
+    "id": "transfer",
+    "prompt": "On the moon, a tiny robot wished for a friend.",
+    "criterion": "Extend an unfamiliar setting without abruptly switching stories."
+  }
+]

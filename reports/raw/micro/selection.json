@@ -1,0 +1,36 @@
+{
+  "dataset_sha256": "08e3ff65dc9a8ae25f088b1d5cb74f06572afab6f45bffc37c4aac96b3e4d89e",
+  "tokenizer_sha256": "1330bd79328d74e438f670c8c3dedf7e3a89d7d1bb4d82920e261331258ce8bc",
+  "selections": [
+    {
+      "seed": 42,
+      "run": "runs/micro-42",
+      "step": 500,
+      "checkpoint": "runs/micro-42/step-000500",
+      "val_loss": 4.128177240490913,
+      "initial_loss": 7.670964777469635,
+      "training_targets": 128000,
+      "weight_sha256": "4dbec64cbb0c607361b5a04cb3fdd15962bb93270951317f6844bd324c162011"
+    },
+    {
+      "seed": 43,
+      "run": "runs/micro-43",
+      "step": 500,
+      "checkpoint": "runs/micro-43/step-000500",
+      "val_loss": 4.127044931054115,
+      "initial_loss": 7.66834682226181,
+      "training_targets": 128000,
+      "weight_sha256": "ae6e124a8bf362dd10f4ddebdc6d601994122ce8d978d93478eb0cfce196db16"
+    },
+    {
+      "seed": 44,
+      "run": "runs/micro-44",
+      "step": 500,
+      "checkpoint": "runs/micro-44/step-000500",
+      "val_loss": 4.098766177892685,
+      "initial_loss": 7.62294065952301,
+      "training_targets": 128000,
+      "weight_sha256": "740b4c92c6da28f1a4b32c8d759975f9413c76403ffe7924c6de55e523590248"
+    }
+  ]
+}

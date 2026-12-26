@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>NeuroCore · Matched sampling and blinded story review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7f6;color:#142622;font:16px/1.54 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:972px;margin:auto;padding:4vh 24px}
+header,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #d4dfda;padding:0 0 22px}
+.logo{display:flex;gap:10px;font-size:20px;letter-spacing:-.6px;align-items:center}
+small,code,pre,.tag{font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace}
+small,.tag{color:#48615a}
+.hero,.notes{display:grid;grid-template-columns:1.15fr 1fr;gap:54px;align-items:center}
+.hero{padding:38px 0 36px}
+h1{font-size:clamp(42px,6vw,62px);letter-spacing:-.063em;line-height:1.03;margin:15px 0 19px;color:#102b25}
+p{margin:0 0 24px;color:#4a615a}
+a{display:inline-flex;gap:16px;align-items:center;padding:15px 23px;background:#066951;color:white;border-radius:8px;font-weight:600;text-decoration:none;box-shadow:0 2px 2px #14382816}
+a:hover,a:focus-visible{background:#004b3a}
+.meta{display:block;margin-top:12px;font-size:12px}
+article{background:white;border:1px solid #ceded7;padding:24px;border-radius:13px;box-shadow:0 3px 9px #0d302907}
+h2{font-size:19px;letter-spacing:-.5px;margin:0 0 12px}
+strong{font-size:29px;letter-spacing:-1.3px;line-height:1.1}
+.green{color:#067459}
+.chart{margin:18px 0 0;width:100%}
+article p{font-size:14px;margin:18px 0 0;border-top:1px solid #e0e7e4;padding-top:16px}
+.notes{align-items:start;border-top:1px solid #d4dfda;padding:32px 0 16px}
+.notes p{font-size:15px}
+pre{margin:0;background:#152e29;border-radius:8px;color:#e6f7ec;padding:16px;overflow:auto}
+footer{border-top:1px solid #d4dfda;padding:19px 0;color:#657770;flex-wrap:wrap}
+footer code{overflow-wrap:anywhere;font-size:11px}
+@media(max-width:740px){.hero,.notes{grid-template-columns:100%;gap:28px}.hero{padding:32px 0}.notes p{margin-bottom:0}header .tag{font-size:11px}article{padding:18px}}
+.study{margin-bottom:30px}.study h2{margin:8px 0;font-size:26px;letter-spacing:-.9px;line-height:1.18}.study div:not(.tag){color:#405850}.study p{margin:0;border:0;padding-top:16px}.table{overflow:auto;margin-top:20px}table{border-collapse:collapse;text-align:right;width:100%;min-width:540px;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{font-size:14px;padding:9px 12px;border-bottom:1px solid #dee7e3}th:first-child{text-align:left}thead{background:#f1f5f3}tbody tr:first-child{color:#075641;background:#e6f4ed;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere}.notes>*{min-width:0}
+.evidence{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0 0 30px;align-items:stretch}
+.evidence article{min-width:0}.evidence h2{margin:8px 0 18px}.evidence small{display:block}
+.interval{padding:6px 0 10px;color:#067459;font-size:26px;font-weight:650;letter-spacing:-.8px}
+@media(max-width:740px){.evidence{grid-template-columns:100%;gap:16px}.hero,.notes{gap:18px}.line{flex-wrap:wrap}}
+@media(max-width:540px){.interval{font-size:22px}.study h2{font-size:21px}}
+.legend{display:flex;gap:8px 15px;flex-wrap:wrap;color:#38534c;font-size:12px}.legend i{display:inline-block;margin-right:5px;width:9px;height:9px;border-radius:2px}
+.interval{font:600 clamp(16px,2vw,22px)/1.3 ui-monospace,monospace;letter-spacing:-0.9px}.study p{font-size:14px}
+@media(max-width:630px){.study h2{font-size:21px}table{min-width:0;white-space:normal;table-layout:fixed}td,th{font-size:12px;padding:8px 3px;overflow-wrap:anywhere}th:first-child{width:23%}.study:not(.review) table:not(.seeds) tr>*:last-child{display:none}.study:not(.review) table:not(.seeds) tr>*:nth-child(4){width:31%}.review th:first-child{width:25%}.review thead{display:none}.review tbody,.review tr{display:block}.review tr{padding:10px 12px;margin-bottom:6px;border-radius:6px;background:#f5f7f6}.review tr th:first-child{display:block;width:100%;text-align:left;font-size:15px}.review td{display:flex;justify-content:space-between;border:0;font-size:13px;line-height:1.4;padding:3px}.review td:before{font-weight:400}.review td:nth-child(2):before{content:'Prompt fit'}.review td:nth-child(3):before{content:'Coherence'}.review td:nth-child(4):before{content:'Readability'}.review td:nth-child(5):before{content:'No loops'}.review td:nth-child(6):before{content:'Total / 8'}.review td:last-child{border-top:1px solid #d4dfda}}
+@media(max-width:420px){main{padding:22px 12px}.study{padding:13px}td,th{font-size:11px;padding:7px 2px}.interval{font-size:16px}.hero{padding:28px 5px}}
+details{margin-top:18px;border-top:1px solid #d4dfda;padding-top:16px;font-size:14px}summary{font-size:15px;font-weight:600;color:#086650;cursor:pointer}summary:focus-visible{outline:2px solid #086650}details .table{margin-top:12px}.evidence .interval{padding:0 0 9px}.contrast{margin-top:9px;font-size:13px;color:#546960}.seeds th:first-child{width:30%}
+</style>
+<main>
+<header><b class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#086650"/><path stroke="#e3fff6" stroke-width="4.2" d="M8 24V8l16 16V8" fill="none"/></svg>NeuroCore</b><span class="tag">v0.1.0 · MIT</span></header>
+<section class="hero">
+<div>
+<div class="tag green">TINYSTORIES &nbsp; / &nbsp; SAMPLING STUDY</div>
+<h1>NeuroCore<br>Micro</h1>
+<p>Nine models, three training seeds and one fixed budget. Compare shuffled windows with two ways of sampling at random.</p>
+<a download="NeuroCore.zip" href="data:application/zip;base64,$data"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-5-5 5 5 5-5M3 14v4h14v-4"/></svg>Download ZIP · $size MiB</a>
+<small class="meta">$count files · source, reports, logs and ratings</small>
+</div>
+<article>
+<h2>Mean validation loss</h2>
+<div class="legend">$legend</div>
+<svg class="chart" viewBox="0 0 420 186" role="img" aria-label="Validation loss in nats per target, averaged over seeds at steps 400 through 4,103" font-size="12" fill="#48615a" font-family="monospace">
+$chart
+<text x="45" y="181">Step 400</text><text x="412" y="181" text-anchor="end">4,103</text>
+</svg>
+<p>Each model trained on 1,050,320 targets. The plot starts at step 400 and shows nats per target on the same validation prefix. At the final step this short prefix ranked the samplers in the opposite order to full validation and the fresh test.</p>
+</article>
+</section>
+<article class="study">
+<div class="tag green">01 &nbsp; / &nbsp; 500 FRESH TEST STORIES</div>
+<h2>Which sampler predicted the next token best?</h2>
+<div>Shuffled training gave <b>$gap_a</b> mean perplexity than aligned draws with replacement and <b>$gap_r</b> than random starts. All models scored the same $targets targets. Lower is better.</div>
+<div class="table"><table><thead><tr><th scope="col">Training</th><th scope="col">Coverage</th><th scope="col">Nats/<wbr>token</th><th scope="col">Perplexity</th><th scope="col">Bits/<wbr>byte</th></tr></thead>
+<tbody>$metrics</tbody></table></div>
+<p>Coverage is the share of distinct training positions visited. Each run used 4,103 updates and the same learning rates. The ± values give the sample standard deviation across seeds 42, 43 and 44. The original full-training bigram scored $bigram perplexity on this holdout.</p>
+<details><summary>Test perplexity by training seed</summary>
+<div class="table"><table class="seeds"><thead><tr><th scope="col">Training</th><th scope="col">Seed 42</th><th scope="col">Seed 43</th><th scope="col">Seed 44</th></tr></thead><tbody>$by_seed</tbody></table></div>
+<p>We reused the three shuffled checkpoints and trained six models from scratch. Aligned draws sample the same fixed windows with replacement. Random starts also change where windows begin. The shuffled weights previously scored 29.41 on a different set of stories. Compare scores within this study.</p></details>
+</article>
+<article class="study review">
+<div class="tag green">02 &nbsp; / &nbsp; BLINDED GENERATION REVIEW</div>
+<h2>How did the stories read?</h2>
+<div>Three AI reviewers each rated 108 anonymous continuations in a different order. Each dimension is scored from 0 to 2. All three methods struggled with coherence. Most credit came from avoiding repetition.</div>
+<div class="table"><table><thead><tr><th scope="col">Training</th><th scope="col">Prompt fit</th><th scope="col">Coherence</th><th scope="col">Readability</th><th scope="col">No loops</th><th scope="col">Total / 8</th></tr></thead>
+<tbody>$quality</tbody></table></div>
+<p>On the 36 matched prompt and seed pairs, shuffled training scored higher than aligned draws $wins times, tied $ties times and scored lower $losses times. The smaller difference from random starts was inconclusive. Pairs of reviewers agreed exactly on $repeats of dimension ratings. All reviewers came from one AI model family. Human replication remains open.</p>
+</article>
+<section class="evidence">
+<article><div class="tag green">SHUFFLED MINUS ALTERNATIVE</div><h2>Test loss difference</h2>
+<small>nats per token · 95% intervals</small>
+<div class="contrast">Versus aligned draws</div><div class="interval">$loss_effect</div>
+<div class="contrast">Versus random starts</div><div class="interval">$random_loss</div>
+<p>Negative values favor shuffled training. We resampled ten-story blocks in 10,000 paired draws.</p></article>
+<article><div class="tag green">SHUFFLED MINUS ALTERNATIVE</div><h2>Story score difference</h2>
+<small>points out of eight · 95% intervals</small>
+<div class="contrast">Versus aligned draws</div><div class="interval">$review_effect</div>
+<div class="contrast">Versus random starts</div><div class="interval">$random_rating</div>
+<p>Positive values favor shuffled training. We resampled 12 prompts, keeping seeds and reviewers together for each prompt.</p></article>
+</section>
+<section class="notes">
+<div><h2>Inside the archive</h2>
+<p>The embedded ZIP includes the Python and TypeScript source, dependency locks, tests and <code>reports/SAMPLING.md</code>. The nine inference checkpoints are supplied separately.</p><p>For a blind human replication, use only the separate review form until scoring is complete. The source archive includes the answer key.</p></div>
+<div><h2>Verify the archived ratings</h2>
+<pre>cd neurocore
+uv sync --locked --extra hf
+uv run --extra hf python scripts/blind_sampling.py verify --output reports/raw/sampling</pre><small class="meta">The ZIP is embedded here for offline download. Initial package installation requires internet access.</small></div>
+</section>
+<footer><small>Revision $rev</small><code>SHA-256 &nbsp;$digest</code></footer>
+</main>
+</html>

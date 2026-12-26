@@ -1,0 +1,64 @@
+{
+  "config": {
+    "approximate": false,
+    "backend": "reference",
+    "license": "unspecified",
+    "limit": 500,
+    "revision": "main",
+    "source": "fixture",
+    "split_seed": 42,
+    "tokenizer_docs": 300
+  },
+  "dtype": "<u2",
+  "duplicates": {
+    "overlap_with_official_validation": 0,
+    "within_official_validation": 0,
+    "within_source": 0
+  },
+  "license": "MIT",
+  "official_validation": false,
+  "requested_vocab_size": 384,
+  "revision": "fixture-v1",
+  "schema": 1,
+  "seed": 42,
+  "source": "fixture",
+  "splits": {
+    "test": {
+      "bytes": 10581,
+      "bytes_per_text_token": 3.740190880169671,
+      "documents": 50,
+      "documents_sha256": "36006b9d5987dc8f7ff40476d389b3eca84f9aa22ff2498a7a6e6cddbf4e04b7",
+      "max_tokens": 60,
+      "mean_tokens": 58.58,
+      "min_tokens": 57,
+      "sha256": "3de7da7c484d7d65ecff9818071e6f06b35c125e98e4a3d436c8724da4adc13f",
+      "tokens": 2929
+    },
+    "train": {
+      "bytes": 84595,
+      "bytes_per_text_token": 3.7395013703474493,
+      "documents": 400,
+      "documents_sha256": "0ac2426594f30aea21210d3ccd0d25da1ada6f0d0b79ad21cc2103e31155887b",
+      "max_tokens": 60,
+      "mean_tokens": 58.555,
+      "min_tokens": 57,
+      "sha256": "10abf4d9f1303dbe9b3d3d782257c35a255485f845c4348293f624991dc0f7a9",
+      "tokens": 23422
+    },
+    "validation": {
+      "bytes": 10555,
+      "bytes_per_text_token": 3.7535561877667143,
+      "documents": 50,
+      "documents_sha256": "d32f876dd171faf1c1e40060cd13944c2697dd29615ca06c164561098b841a19",
+      "max_tokens": 60,
+      "mean_tokens": 58.24,
+      "min_tokens": 57,
+      "sha256": "6da3261f1ddf97202e11f588d2d45cb798fab5796f4b4b91cc632b5753fc850f",
+      "tokens": 2912
+    }
+  },
+  "tokenizer_documents": 300,
+  "tokenizer_documents_sha256": "783cc8ddba4caa1b49995b87b0c24b44e020a5600df1cad36190b26e67b1ae07",
+  "version": "c2b4d7c56a1e449461173c7c45d846600064df8c8c2e47a922d361bf8046e8c6",
+  "vocab_size": 384
+}

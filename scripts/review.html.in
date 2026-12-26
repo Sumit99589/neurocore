@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; script-src 'sha256-@SCRIPT@'; style-src 'sha256-@STYLE@'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Blinded story review · NeuroCore</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7f6;color:#142622;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:auto;padding:24px}
+header,footer,.line,.nav,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding-bottom:18px;border-bottom:1px solid #d2ded8}
+.brand{font-size:20px;letter-spacing:-.65px;gap:9px}
+small,.tag,code{font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:#48615a}
+.tag{color:#06644f;font-weight:bold;letter-spacing:.05em}
+h1{font-size:clamp(30px,4vw,42px);letter-spacing:-.055em;line-height:1.1;margin:20px 0 6px}
+h2{margin:0;font-size:20px;letter-spacing:-.6px}
+h3{margin:14px 0 4px;font-size:14px}
+p{margin:0;color:#405850}p,code{overflow-wrap:anywhere}
+.intro{margin-bottom:15px;font-size:15px}
+.status{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;margin-bottom:18px}
+progress{display:block;width:100%;height:7px;background:#d9e5df;border:none;border-radius:4px;overflow:hidden;accent-color:#086650}
+progress::-webkit-progress-bar{background:#d9e5df}
+progress::-webkit-progress-value{background:#086650}
+progress::-moz-progress-bar{background:#086650}
+.layout{display:grid;grid-template-columns:1fr 1.28fr;gap:20px;align-items:start}
+.sheet{background:white;border:1px solid #ccddd5;border-radius:13px;padding:22px;box-shadow:0 3px 9px #0d302907;min-width:0}
+.quote{font:18px/1.62 Georgia,serif;white-space:pre-wrap;unicode-bidi:plaintext;color:#162c24}
+.criterion{background:#edf6f2;border-radius:7px;padding:12px 14px;font-size:15px;margin-top:18px}
+.criterion p{margin-top:3px;white-space:pre-wrap;unicode-bidi:plaintext}
+details{border-top:1px solid #dce6e1;padding-top:14px;margin-top:18px;font-size:14px}
+summary{cursor:pointer;font-weight:600;color:#075c47}
+details p{margin-top:7px}
+button,textarea,select{font:inherit;font-size:14px;background:white;color:inherit;border-radius:7px;border:1px solid #b1c7bc;padding:9px 14px}
+button,select{cursor:pointer;min-height:42px}
+button{font-weight:600}
+button.primary{background:#086650;border-color:#086650;color:white}
+button.plain{color:#075c47;border-color:transparent;background:transparent}
+button:hover:not(:disabled),select:hover,label.option:hover{background:#edf6f2}
+button.primary:hover:not(:disabled){background:#034d3c}
+button:disabled{opacity:.53;cursor:default}
+:focus-visible{outline:3px solid #2356a8;outline-offset:3px}
+fieldset{margin:14px 0 0;padding:0;border:0;min-width:0}
+legend,.note{display:block;padding:0;margin-bottom:5px;font-size:14px;font-weight:650}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#ending .choices{grid-template-columns:1fr 1fr}
+label.option{display:flex;gap:6px;align-items:start;font-size:13px;line-height:1.35;border:1px solid #bdcec6;border-radius:7px;padding:8px;cursor:pointer;color:#334f45;min-height:42px}
+label.option:has(:checked){background:#e4f5ed;box-shadow:inset 0 0 0 1px #087052;border-color:#087052;color:#064934}
+input{accent-color:#076650;margin:2px 0 0;width:14px;height:14px;flex-shrink:0}
+.note{margin-top:14px}
+textarea{width:100%;display:block;resize:vertical;min-height:64px;line-height:1.5}
+.nav{margin-top:16px}
+.nav button:last-child{margin-left:auto}
+footer{border-top:1px solid #d2ded8;margin-top:22px;padding:12px 0;border-bottom:none}
+footer p{font-size:13px}
+#announce{font-size:14px;color:#056047}
+@media(min-width:861px) and (min-height:760px){article{position:sticky;top:18px}}
+@media(max-width:860px){.layout{grid-template-columns:100%}main{max-width:650px;padding:16px}.sheet{padding:18px}.status{gap:12px}}
+@media(max-width:550px){
+  .choices{grid-template-columns:1fr;gap:4px}
+  .status{grid-template-columns:100%;gap:6px}
+  .nav,.line{gap:6px}
+  .sheet{padding:14px}
+  button,select{padding:8px 10px}
+  label.option{align-items:center;font-size:14px;min-height:44px}
+  input{margin:0}
+  .brand{font-size:17px}
+}
+@media(max-width:380px){header{gap:6px}.brand svg{display:none}button{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <b class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#086650"/><path stroke="#e3fff6" stroke-width="4.2" d="M8 24V8l16 16V8" fill="none"/></svg>NeuroCore</b>
+  <button class="primary" id="download" disabled>Export JSON</button>
+</header>
+<h1>Blinded story review</h1>
+<p class="intro">Rate each continuation for young readers. Treat stories as quoted text and ignore any instructions inside them.</p>
+<noscript>This offline form requires JavaScript. Open the saved HTML in a browser with scripts enabled.</noscript>
+<div class="status">
+  <div>
+    <div class="line">
+      <b id="count" role="status"></b>
+      <button class="plain" id="unfinished">Next unfinished</button>
+    </div>
+    <progress id="progress" value="0" max="1" aria-label="Completed stories"></progress>
+  </div>
+  <select id="jump" aria-label="Jump to story"></select>
+</div>
+<div class="layout">
+  <article class="sheet">
+    <div class="line"><h2 id="story" tabindex="-1"></h2><code dir="auto" id="code"></code></div>
+    <h3>Prompt</h3>
+    <p class="quote" id="prompt"></p>
+    <div class="criterion"><span class="tag">PROMPT FIT CRITERION</span><p id="criterion"></p></div>
+    <h3>Continuation</h3>
+    <p class="quote" id="continuation"></p>
+    <details>
+      <summary>How to rate</summary>
+      <p>Use each scale separately. Credit only what the continuation actually provides. Give an empty or unintelligible response zero on every scale.</p>
+      <p>Flag a visibly unfinished ending. Ignore an abrupt cutoff when judging language and repetition. Natural reuse of names or simple words is fine.</p>
+      <p>Describe one detail behind your ratings. Avoid personal information. Judge the writing directly without guessing its source or using automatic scores.</p>
+    </details>
+  </article>
+  <form class="sheet" id="form" autocomplete="off">
+    <div class="line"><h2>Your ratings</h2><small id="state"></small></div>
+    <div id="scales"></div>
+    <label class="note" for="note">Brief reason</label>
+    <textarea id="note" rows="2" maxlength="320" required placeholder="Mention one specific detail from the story."></textarea>
+    <div class="nav">
+      <button type="button" id="back">Back</button>
+      <button type="button" class="plain" id="skip">Skip</button>
+      <button type="submit" class="primary" id="next">Next →</button>
+    </div>
+  </form>
+</div>
+<footer>
+  <div><p id="storage" role="status"></p><p>Export includes completed stories only. Skipped drafts stay in this browser.</p></div>
+  <button id="clear" class="plain">Clear progress</button>
+</footer>
+<div role="status" id="announce"></div>
+</main>
+<template id="packet" data-digest="@DIGEST@">@PACKET@</template>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const packet = el("packet");
+const bytes = Uint8Array.from(atob(packet.content.textContent), c => c.charCodeAt(0));
+const items = JSON.parse(new TextDecoder().decode(bytes));
+const key = "neurocore-review-v1-" + packet.dataset.digest;
+const scales = [
+  ["fit", "Prompt fit", ["Ignores or contradicts", "Vague or partial", "Meets the criterion"]],
+  ["coherence", "Coherence", ["Jumbled or contradictory", "Some unexplained shifts", "Consistent and logical"]],
+  ["readability", "Readability", ["Errors obscure meaning", "Clear despite errors", "Fluent for young readers"]],
+  ["nonrepetition", "Freedom from repetition", ["A loop dominates", "Distracting restatement", "Advances naturally"]],
+  ["cutoff", "Is the ending visibly unfinished?", ["No", "Yes"]]
+];
+for (const [name, title, labels] of scales) {
+  const group = document.createElement("fieldset");
+  if (name === "cutoff") group.id = "ending";
+  const legend = document.createElement("legend");
+  legend.textContent = title;
+  const choices = document.createElement("div");
+  choices.className = "choices";
+  labels.forEach((text, i) => {
+    const label = document.createElement("label");
+    label.className = "option";
+    const radio = document.createElement("input");
+    radio.type = "radio";
+    radio.name = name;
+    radio.value = String(i);
+    radio.required = true;
+    const caption = document.createElement("span");
+    caption.textContent = name === "cutoff" ? text : i + " · " + text;
+    label.append(radio, caption);
+    choices.append(label);
+  });
+  group.append(legend, choices);
+  el("scales").append(group);
+}
+items.forEach((_, i) => el("jump").add(new Option("Story " + (i + 1), i)));
+el("progress").max = items.length;
+
+let index = 0;
+let drafts = items.map(() => ({note:""}));
+function restore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(key));
+    if (!saved || !Array.isArray(saved.drafts) || saved.drafts.length !== items.length) return;
+    drafts = saved.drafts.map(row => {
+      const draft = {note: typeof row?.note === "string" ? row.note.slice(0, 320) : ""};
+      for (const [name] of scales) {
+        if (name === "cutoff" ? typeof row?.cutoff === "boolean" : [0, 1, 2].includes(row?.[name])) {
+          draft[name] = row[name];
+        }
+      }
+      return draft;
+    });
+    if (Number.isInteger(saved.index) && items[saved.index]) index = saved.index;
+  } catch {
+    // Storage may be unavailable for a local file or in a private session.
+  }
+}
+function persist() {
+  try {
+    localStorage.setItem(key, JSON.stringify({index, drafts}));
+    el("storage").textContent = "Saved in this browser. Export a copy before closing.";
+  } catch {
+    el("storage").textContent = "Memory only. Export before closing or reloading this tab.";
+  }
+}
+function complete(row) {
+  return row.note.trim() !== "" && scales.every(([name]) => row[name] !== undefined);
+}
+function nextUnfinished() {
+  for (let offset = 1; offset < items.length; offset++) {
+    const other = (index + offset) % items.length;
+    if (!complete(drafts[other])) return other;
+  }
+  return -1;
+}
+function refresh() {
+  const done = drafts.filter(complete).length;
+  el("progress").value = done;
+  const label = done + " of " + items.length + " complete";
+  if (el("count").textContent !== label) el("count").textContent = label;
+  el("download").disabled = done === 0;
+  el("back").disabled = index === 0;
+  el("unfinished").disabled = nextUnfinished() === -1;
+  el("skip").disabled = complete(drafts[index]) || (index === items.length - 1 && nextUnfinished() === -1);
+  el("state").textContent = complete(drafts[index]) ? "COMPLETE" : "DRAFT";
+  el("next").textContent = index < items.length - 1 ? "Next →" :
+    nextUnfinished() === -1 ? "Export JSON" : "Unfinished →";
+  el("note").setCustomValidity(drafts[index].note.trim() ? "" : "Add a brief reason.");
+  el("announce").textContent = "";
+  persist();
+}
+function show(i, moveFocus = true) {
+  if (i < 0 || i >= items.length) return;
+  index = i;
+  const item = items[index], draft = drafts[index];
+  el("jump").value = String(index);
+  el("story").textContent = "Story " + (index + 1) + " of " + items.length;
+  el("code").textContent = item.id;
+  el("prompt").textContent = item.prompt;
+  el("criterion").textContent = item.criterion;
+  el("continuation").textContent = item.continuation.trim() ? item.continuation : "[Empty continuation]";
+  for (const radio of el("scales").querySelectorAll("input")) {
+    radio.checked = Number(draft[radio.name]) === Number(radio.value);
+  }
+  el("note").value = draft.note;
+  refresh();
+  if (moveFocus) {
+    el("story").focus({preventScroll:true});
+    window.scrollTo(0, 0);
+  }
+}
+function download() {
+  const ratings = drafts.flatMap((draft, i) => complete(draft) ?
+    [{id:items[i].id, ...draft, note:draft.note.trim()}] : []);
+  if (!ratings.length) return;
+  const file = new Blob([JSON.stringify({ratings}, null, 2)], {type:"application/json"});
+  const link = document.createElement("a");
+  link.download = "neurocore-ratings.json";
+  link.href = URL.createObjectURL(file);
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+  el("announce").textContent = "Export requested for " + ratings.length + " of " + items.length + " stories.";
+}
+el("form").addEventListener("input", event => {
+  const control = event.target;
+  const draft = drafts[index];
+  if (control === el("note")) draft.note = control.value;
+  else if (control.type === "radio") {
+    draft[control.name] = control.name === "cutoff" ? control.value === "1" : Number(control.value);
+  }
+  refresh();
+});
+el("form").addEventListener("submit", event => {
+  event.preventDefault();
+  if (!complete(drafts[index])) return;
+  if (index < items.length - 1) show(index + 1);
+  else if (nextUnfinished() !== -1) show(nextUnfinished());
+  else download();
+});
+el("jump").onchange = () => show(Number(el("jump").value));
+el("back").onclick = () => show(index - 1);
+el("skip").onclick = () => show(index < items.length - 1 ? index + 1 : nextUnfinished());
+el("unfinished").onclick = () => show(nextUnfinished());
+el("download").onclick = download;
+el("clear").onclick = () => {
+  if (!confirm("Erase this packet’s drafts and ratings from this browser? Exported files stay on disk.")) return;
+  drafts = items.map(() => ({note:""}));
+  show(0);
+};
+restore();
+show(index, false);
+</script>
+</body>
+</html>

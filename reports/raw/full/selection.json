@@ -1,0 +1,180 @@
+{
+  "rule": "Final update of each complete pass. Previous endpoints fixed by earlier study.",
+  "tokenizer_sha256": "1330bd79328d74e438f670c8c3dedf7e3a89d7d1bb4d82920e261331258ce8bc",
+  "dataset_sha256": "08e3ff65dc9a8ae25f088b1d5cb74f06572afab6f45bffc37c4aac96b3e4d89e",
+  "test_sha256": "24b2232e686585f5f5b8b6712aa05817d013b5ecec98a3779ed823d99d3f7f86",
+  "selections": [
+    {
+      "seed": 42,
+      "checkpoint": "runs/full-42/step-004103",
+      "weight_sha256": "5c1e4ae66b633e8ce622bff4b444710303bcd7f56fcf19254cdc97e01c5e2f6a",
+      "step": 4103,
+      "training_targets": 1050320,
+      "initial_loss": 7.670964777469635,
+      "val_loss": 3.1281185001134872,
+      "short_checkpoint": "runs/micro-42/step-000500",
+      "short_sha256": "4dbec64cbb0c607361b5a04cb3fdd15962bb93270951317f6844bd324c162011",
+      "short_targets": 128000
+    },
+    {
+      "seed": 43,
+      "checkpoint": "runs/full-43/step-004103",
+      "weight_sha256": "49e9250c1ad5e5f282f7de3a41150c330ed3997b0febc57ea14ae577fc37384c",
+      "step": 4103,
+      "training_targets": 1050320,
+      "initial_loss": 7.66834682226181,
+      "val_loss": 3.1193400770425797,
+      "short_checkpoint": "runs/micro-43/step-000500",
+      "short_sha256": "ae6e124a8bf362dd10f4ddebdc6d601994122ce8d978d93478eb0cfce196db16",
+      "short_targets": 128000
+    },
+    {
+      "seed": 44,
+      "checkpoint": "runs/full-44/step-004103",
+      "weight_sha256": "b0fff9657d59b5a2fb2fbe12f11c6121cf1dd57b52d056bedc0313695093c786",
+      "step": 4103,
+      "training_targets": 1050320,
+      "initial_loss": 7.62294065952301,
+      "val_loss": 3.1401864886283875,
+      "short_checkpoint": "runs/micro-44/step-000500",
+      "short_sha256": "740b4c92c6da28f1a4b32c8d759975f9413c76403ffe7924c6de55e523590248",
+      "short_targets": 128000
+    }
+  ],
+  "controls": {
+    "training_targets": 1050320,
+    "validation_targets": 112130,
+    "observed_pairs": 96891,
+    "vocab_size": 2048,
+    "bigram": {
+      "alpha": 0.1,
+      "loss": 3.703702931725641,
+      "perplexity": 40.597355609910885,
+      "grid": [
+        {
+          "alpha": 0.1,
+          "loss": 3.703702931725641,
+          "perplexity": 40.597355609910885
+        }
+      ]
+    },
+    "tuned_bigram": {
+      "alpha": 0.01,
+      "loss": 3.6135525779231354,
+      "perplexity": 37.0976111452036,
+      "grid": [
+        {
+          "alpha": 0.001,
+          "loss": 3.6815951332744734,
+          "perplexity": 39.709685820937324
+        },
+        {
+          "alpha": 0.003,
+          "loss": 3.642536867328727,
+          "perplexity": 38.188593338933394
+        },
+        {
+          "alpha": 0.01,
+          "loss": 3.6135525779231354,
+          "perplexity": 37.0976111452036
+        },
+        {
+          "alpha": 0.03,
+          "loss": 3.6195737135028607,
+          "perplexity": 37.32165471306781
+        },
+        {
+          "alpha": 0.1,
+          "loss": 3.703702931725641,
+          "perplexity": 40.597355609910885
+        },
+        {
+          "alpha": 0.3,
+          "loss": 3.89628248267745,
+          "perplexity": 49.21913559190017
+        }
+      ]
+    },
+    "discount_bigram": {
+      "discount": 0.55,
+      "loss": 3.551934528941158,
+      "perplexity": 34.88073004256506,
+      "grid": [
+        {
+          "discount": 0.1,
+          "loss": 3.5974045682258335,
+          "perplexity": 36.50336938427221
+        },
+        {
+          "discount": 0.25,
+          "loss": 3.566982531386804,
+          "perplexity": 35.409584475400585
+        },
+        {
+          "discount": 0.4,
+          "loss": 3.555788325567048,
+          "perplexity": 35.01541263528308
+        },
+        {
+          "discount": 0.55,
+          "loss": 3.551934528941158,
+          "perplexity": 34.88073004256506
+        },
+        {
+          "discount": 0.7,
+          "loss": 3.552933189011345,
+          "perplexity": 34.91558143432771
+        },
+        {
+          "discount": 0.8,
+          "loss": 3.5562740354567195,
+          "perplexity": 35.03242409847448
+        },
+        {
+          "discount": 0.9,
+          "loss": 3.562702674985154,
+          "perplexity": 35.25836037814718
+        }
+      ],
+      "continuation_pseudocount": 0.01
+    }
+  },
+  "protocol": {
+    "base": "configs/micro.yaml",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "overrides": [
+      "data.limit=5020",
+      "data.exclude_prefix=20",
+      "data.split_seed=42",
+      "train.device=cpu",
+      "train.threads=1",
+      "train.steps=4103",
+      "train.sampling=single_pass",
+      "train.validate_every=200",
+      "train.sample_every=500",
+      "train.save_every=500"
+    ],
+    "fresh_source_offset": 5020,
+    "fresh_documents": 500,
+    "primary_baseline": {
+      "name": "bigram",
+      "alpha": 0.1
+    },
+    "bootstrap": {
+      "seed": 2026,
+      "replicates": 10000,
+      "stories_per_block": 10
+    },
+    "validation_contexts": [
+      1,
+      8,
+      32,
+      128
+    ],
+    "group_test_by_training_pair_presence": true
+  }
+}

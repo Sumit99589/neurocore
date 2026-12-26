@@ -1,0 +1,22 @@
+seed: 42
+data: {source: fixture, limit: 500}
+model:
+  vocab_size: 384
+  context: 64
+  dim: 64
+  hidden: 192
+  layers: 2
+  heads: 4
+  kv_heads: 4
+  position: learned
+  activation: gelu
+  norm: layer
+  backend: reference
+train:
+  run: smoke
+  steps: 100
+  warmup: 5
+  batch_size: 8
+  lr: 0.003
+  validate_every: 20
+  save_every: 20

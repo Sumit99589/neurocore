@@ -1,0 +1,11 @@
+{
+  "omitted_prefix": 22,
+  "omitted_recurrences": 0,
+  "remaining_train": 5000,
+  "remaining_official_validation": 500,
+  "overlap_with_omitted": 0,
+  "train_duplicated_text": 0,
+  "validation_duplicated_text": 0,
+  "cross_split_overlap": 0,
+  "version": "7e83927ab4f59b15ef79188d28040cc3695e99f1bd681591a97e37ba6cd5faee"
+}

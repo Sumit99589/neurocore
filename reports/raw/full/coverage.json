@@ -1,0 +1,49 @@
+{
+  "method": "Sampler replay against independently reconstructed positions and training logs",
+  "train_sha256": "772edac6ec1160d2f56df4f448412c33292a5212d652fab241b18d1b69c1a4b3",
+  "tokenizer_sha256": "1330bd79328d74e438f670c8c3dedf7e3a89d7d1bb4d82920e261331258ce8bc",
+  "runs": [
+    {
+      "seed": 42,
+      "weight_sha256": "5c1e4ae66b633e8ce622bff4b444710303bcd7f56fcf19254cdc97e01c5e2f6a",
+      "checkpoint_updates": 4103,
+      "metrics_rows": 4104,
+      "order_sha256": "473b1f54283fda43a59218aaf450db4996d29244cb438c4063a2fc7cd6901aea",
+      "targets": 1050320,
+      "windows": 8206,
+      "steps": 4103,
+      "unique_transition_positions": 1050320,
+      "last_update_targets": 208,
+      "ignored_padding": 48,
+      "replayed_pairs_u16le_sha256": "78b62bc09ba6ede1f08069537618d81df993c8d471009c06336c23b8b244b2da"
+    },
+    {
+      "seed": 43,
+      "weight_sha256": "49e9250c1ad5e5f282f7de3a41150c330ed3997b0febc57ea14ae577fc37384c",
+      "checkpoint_updates": 4103,
+      "metrics_rows": 4104,
+      "order_sha256": "4b6b61602e07cd50309486b56b62728c72dae713561adb164325984c298f4ada",
+      "targets": 1050320,
+      "windows": 8206,
+      "steps": 4103,
+      "unique_transition_positions": 1050320,
+      "last_update_targets": 208,
+      "ignored_padding": 48,
+      "replayed_pairs_u16le_sha256": "32046ca87cca626b998d0463e8a29873fc4a9ec7fc0555de2c14c6a4c751f1cd"
+    },
+    {
+      "seed": 44,
+      "weight_sha256": "b0fff9657d59b5a2fb2fbe12f11c6121cf1dd57b52d056bedc0313695093c786",
+      "checkpoint_updates": 4103,
+      "metrics_rows": 4104,
+      "order_sha256": "bd01d6b9e31609159d53adb396b015db235dfcd18a8485dba5d950748e205074",
+      "targets": 1050320,
+      "windows": 8206,
+      "steps": 4103,
+      "unique_transition_positions": 1050320,
+      "last_update_targets": 208,
+      "ignored_padding": 48,
+      "replayed_pairs_u16le_sha256": "1bfff07875a82003adca3a33a29b8c3f8263f1836967161c504db4854e5604a7"
+    }
+  ]
+}
